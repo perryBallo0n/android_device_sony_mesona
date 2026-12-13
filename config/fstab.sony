@@ -6,3 +6,6 @@
 /dev/block/mmcblk0p10  /system  ext4  ro                                                  wait
 /dev/block/mmcblk0p11  /cache   ext4  noatime,nosuid,nodev,nomblk_io_submit,errors=panic  wait,check
 /dev/block/mmcblk0p15  /data    ext4  noatime,nosuid,nodev,nomblk_io_submit,errors=panic  wait,check
+/dev/block/zram0        none     swap    defaults                                            zramsize=201326592
+/devices/platform/msm_sdcc.3/mmc_host/mmc0*  auto  auto  defaults  voldmanaged=sdcard0:16,nonremovable,noemulatedsd
+/devices/platform/msm_sdcc.1/mmc_host/mmc1*  auto  auto  defaults  voldmanaged=sdcard1:auto

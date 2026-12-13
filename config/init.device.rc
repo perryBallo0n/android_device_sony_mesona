@@ -1,10 +1,11 @@
 on early-boot
-    write /sys/class/android_usb/android0/enable 0
-    write /sys/class/android_usb/android0/idVendor 0FCE
-    write /sys/class/android_usb/android0/idProduct E188
-    write /sys/class/android_usb/android0/functions mass_storage
-    write /sys/class/android_usb/android0/enable 1
-    exec /system/bin/battery_charging
+    # Disabled: conflicted with init.sony.usb.rc (idProduct E188 mass_storage)
+    # write /sys/class/android_usb/android0/enable 0
+    # write /sys/class/android_usb/android0/idVendor 0FCE
+    # write /sys/class/android_usb/android0/idProduct E188
+    # write /sys/class/android_usb/android0/functions mass_storage
+    # write /sys/class/android_usb/android0/enable 1
+    # exec /system/bin/battery_charging
 
 on post-fs
     #Permission for Lights
